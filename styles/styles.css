@@ -9,6 +9,23 @@ body {
     font-family: roboto, arial, sans-serif;
 }
 
+header,
+.grid,
+footer {
+    max-width: 840px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: steelblue;
+    padding: .5rem;
+    border-bottom: 2px solid steelblue;
+}
+
+p {
+    margin: 1rem;
+}
+
 nav {
     background-color: steelblue;
     padding: 1rem;
@@ -23,13 +40,7 @@ nav a {
     text-decoration: none;
     font-size: 1.2rem;
     font-weight: 700;
-    color: #fff
-}
-
-h1 {
-    color: steelblue;
-    padding: .5rem;
-    border-bottom: 2px solid steelblue;
+    color: #fff;
 }
 
 .grid {
@@ -42,13 +53,6 @@ main {
     margin: 1rem;
 }
 
-aside {
-    width: 20rem;
-    position: relative;
-    grid-column: 1/2;
-    grid-row: 1/2;
-}
-
 main img {
     width: 150px;
     height: auto;
@@ -59,8 +63,11 @@ main img {
     margin: 0 0 1rem 1rem;
 }
 
-p {
-    margin: 1rem;
+aside {
+    width: 20rem;
+    position: relative;
+    grid-column: 1/2;
+    grid-row: 1/2;
 }
 
 aside img {
@@ -80,7 +87,6 @@ footer {
     text-align: center;
 }
 
-/* Class Selectors */
 .box {
     margin: 1rem;
     border: 1px solid rgba(0, 0, 0, .1);
@@ -91,11 +97,4 @@ footer {
 
 .indent {
     padding-left: 2rem;
-}
-
-header,
-.grid,
-footer {
-    max-width: 840px;
-    margin: 0 auto;
 }
