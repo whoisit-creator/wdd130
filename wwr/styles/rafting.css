@@ -236,6 +236,9 @@ header nav a {
 .employee-list img {
     display: block;
     margin: 0 auto;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
 }
 
 /* Footer */
