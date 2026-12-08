@@ -35,46 +35,47 @@
         <div class="contact-layout">
             <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d50803.45999090807!2d-107.84518763471517!3d37.266298836900894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1796346327713!5m2!1sen!2sus" title="Map showing the location of Rapid Rides Rafting" width="600" height="450" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
-            <form class="contact-form">
-                <div class="form-item label-narrow">
-                    <label for="fullname">Name</label>
-                    <input type="text" id="fullname" name="fullname" placeholder="Placeholder" required>
+            <form>
+                <div class="form-item">
+                    <label for="subname">Name</label>
+                    <input type="text" id="subname" name="subname" placeholder="Your full name" required>
                 </div>
-
-                <div class="form-item label-narrow">
-                    <label for="useremail">Email</label>
-                    <input type="email" id="useremail" name="useremail" placeholder="Placeholder" required>
+                <div class="form-item">
+                    <label for="subemail">Email</label>
+                    <input type="email" id="subemail" name="subemail" placeholder="you@example.com" required>
                 </div>
+                <button type="submit">Join the Crew</button>
+            </form>
 
-                <div class="form-item label-narrow">
-                    <p>Message Purpose</p>
-                    <div class="radio-group">
-                        <div class="check-item">
-                            <input type="radio" id="general" name="purpose" value="general">
-                            <label for="general">General Inquiry</label>
-                        </div>
-                        <div class="check-item">
-                            <input type="radio" id="reservation" name="purpose" value="reservation">
-                            <label for="reservation">Reservation Question</label>
-                        </div>
-                        <div class="check-item">
-                            <input type="radio" id="suggestion" name="purpose" value="suggestion">
-                            <label for="suggestion">Website Suggestion</label>
-                        </div>
+            <div class="form-item label-narrow">
+                <p>Message Purpose</p>
+                <div class="radio-group">
+                    <div class="check-item">
+                        <input type="radio" id="general" name="purpose" value="general">
+                        <label for="general">General Inquiry</label>
+                    </div>
+                    <div class="check-item">
+                        <input type="radio" id="reservation" name="purpose" value="reservation">
+                        <label for="reservation">Reservation Question</label>
+                    </div>
+                    <div class="check-item">
+                        <input type="radio" id="suggestion" name="purpose" value="suggestion">
+                        <label for="suggestion">Website Suggestion</label>
                     </div>
                 </div>
+            </div>
 
-                <div class="form-item">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="4" placeholder="Type here" required></textarea>
-                </div>
+            <div class="form-item">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Type here" required></textarea>
+            </div>
 
-                <div class="check-item">
-                    <input type="checkbox" id="newsletter" name="newsletter">
-                    <label for="newsletter">Please subscribe me to the monthly newsletter</label>
-                </div>
+            <div class="check-item">
+                <input type="checkbox" id="newsletter" name="newsletter">
+                <label for="newsletter">Please subscribe me to the monthly newsletter</label>
+            </div>
 
-                <button type="submit">Get in Touch!</button>
+            <button type="submit">Get in Touch!</button>
             </form>
         </div>
 
@@ -82,15 +83,15 @@
             <h2>We Are Here to Serve You</h2>
             <div class="employee-list">
                 <figure>
-                    <img src="images/cold_me.jpg" alt="Portrait of Name One" width="150" height="150">
+                    <img src="images/cold_me.jpg" alt="Portrait of Head Guide" width="150" height="150">
                     <figcaption>Ernesto, Head Guide</figcaption>
                 </figure>
                 <figure>
-                    <img src="images/home_me.jpg" alt="Portrait of Name Two" width="150" height="150">
+                    <img src="images/home_me.jpg" alt="Portrait of Reservation Manager" width="150" height="150">
                     <figcaption>Peter, Reservations Manager</figcaption>
                 </figure>
                 <figure>
-                    <img src="images/missionary_me.jpg" alt="Portrait of Name Three" width="150" height="150">
+                    <img src="images/missionary_me.jpg" alt="Portrait of Safety Coordinator" width="150" height="150">
                     <figcaption>john, Safety Coordinator</figcaption>
                 </figure>
             </div>
@@ -98,7 +99,10 @@
     </main>
 
     <footer>
-        <p>©2026 Rapid Rides Rafting, Ernesto Hernandez</p>
+        <div>
+            <p>©2026 Rapid Rides Rafting, Ernesto Hernandez</p>
+            <p><a href="images/contact-wireframe.png">Contact Us Wireframe</a></p>
+        </div>
         <nav class="socialmedia">
             <a href="https://facebook.com">
                 <img src="images/facebook.png" alt="Facebook">

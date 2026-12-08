@@ -98,7 +98,6 @@ header nav a {
     width: 100%;
     padding: 16px;
     text-align: center;
-    opacity: 0.7;
     background-color: var(--accent1-color);
     color: #fff;
 }
@@ -263,4 +262,143 @@ footer {
     display: block;
     width: 32px;
     height: auto;
+}
+
+/* ===== W06: home and trips pages ===== */
+
+/* Button link (home hero + trips) */
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: var(--accent2-color);
+    color: var(--accent1-color);
+    border: 2px solid var(--accent2-color);
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+
+.button:hover,
+.button:focus-visible {
+    background-color: #fff;
+    border-color: var(--primary-color);
+}
+
+/* Home page */
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin: 16px;
+}
+
+.feature {
+    margin: 0;
+    padding: 0;
+}
+
+.feature img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.feature h2 {
+    margin-top: 12px;
+}
+
+.feature p {
+    margin: 8px 0 0;
+    padding: 0;
+}
+
+.newsletter {
+    background-color: var(--primary-color);
+    color: #fff;
+    text-align: center;
+}
+
+.newsletter h2 {
+    color: var(--accent2-color);
+}
+
+.newsletter .contact-form {
+    margin-top: 16px;
+    text-align: left;
+}
+
+.newsletter .contact-form button {
+    background-color: var(--accent2-color);
+    color: var(--accent1-color);
+    font-weight: 700;
+}
+
+.newsletter .contact-form button:hover,
+.newsletter .contact-form button:focus-visible {
+    background-color: #fff;
+}
+
+/* Trips page */
+.page-intro {
+    text-align: center;
+}
+
+.trip-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin: 16px;
+}
+
+.trip {
+    margin: 0;
+    padding: 0 0 8px;
+    border: 1px solid #777;
+}
+
+.trip img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.trip h2 {
+    margin: 12px 16px 0;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    padding: 8px;
+    font-weight: 700;
+}
+
+th,
+td {
+    padding: 8px 12px;
+    border: 1px solid #777;
+    text-align: left;
+}
+
+th {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eee;
+}
+
+.trip-cta {
+    text-align: center;
 }
